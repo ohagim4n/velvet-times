@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Home
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="main-div">
+    <div class="main-div2"> 
+        <div class="inside-div">
+            <div class="inside-div2">
+                <div class="top-text-div">
+                    <div class="text-div">
+                        <h1 class="text">CUSTOM WATCHES FOR ANY OCCASION</h1>
+                    </div>
+                    <div class="top-text-div2">
+                        <div class="top-bottom-div">
+                            <div class="top-bottom-div2">
+                                <a class="top-bottom-text" href="{% url 'latest' %}">OUR COLLECTIONS</a>
+                                <a class="top-bottom-text" href="{% url 'latest' %}">ORDER NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="inside-div3">
+                <img class="top-img" src="{% static 'images/header-bg-2.png' %}" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <div class="div" id="div-1">
+        <div class="div-inside">
+            <img class="top-img2" src="{% static 'images/store-bg-2.png' %}" alt="">
+        </div>
+        <div class="div-inside2">
+            <div class="div-main-text">
+                <p class="about2">ABOUT</p>
+                <div class="lorem-div">
+                    <p class="lorem">Memphis clinched a spot in the play-in tournament with the victory, but the fight for seeding continues. The race for the No. 8 spot in the West -- and the safety net of having to win just one of two games to make the playoffs -- could come down to the regular seasons final day, when Memphis and Golden State meet. The good thing for the Grizzlies is they dont have to leave home until that matchup as they have games against Dallas and two against Sacramento before the finale</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="div2" id="div-2">
+        <div class="inside-div2-collect">
+            <div class="div2-inside">
+                <div class="collect-div">
+                    <p class="collection">COLLECTIONS</p>
+                </div>
+                <div class="lat-popu-div">
+                    <a class="latest-div late-pop" href="{% url 'latest' %}">LATEST</a>
+                    <a class="latest-div late-pop" href="{% url 'latest' %}#popular">POPULAR</a>
+                </div>
+                <div class="main-watch-div">
+                    <div class="watch-div">
+                        <div class="watch-img-div">
+                            <img class="watch-image" src="{% static 'images/watch-2.png' %}" alt="">
+                        </div>
+                        <div class="watch-text-main-div">
+                            <a class="watch-text" href="{% url 'latest' %}">ORIENT</a>
+                            <a class="watch-text2" href="{% url 'latest' %}">₹ 899</a>
+                        </div>
+                    </div>
+
+                    <div class="watch-div">
+                        <div class="watch-img-div">
+                            <img class="watch-image" src="{% static 'images/watch-3.png' %}" alt="">
+                        </div>
+                        <div class="watch-text-main-div">
+                            <a class="watch-text" href="{% url 'latest' %}">SEIKO</a>
+                            <a class="watch-text2" href="{% url 'latest' %}">₹ 1099</a>
+                        </div>
+                    </div>
+
+                    <div class="watch-div">
+                        <div class="watch-img-div">
+                            <img class="watch-image" src="{% static 'images/watch-1.png' %}" alt="">
+                        </div>
+                        <div class="watch-text-main-div">
+                            <a class="watch-text" href="{% url 'latest' %}">ROAMER</a>
+                            <a class="watch-text2" href="{% url 'latest' %}">₹ 1599</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="brand-main-div">
+        <div class="brand-inside-div">
+            <div class="brand-div">
+                <img class="brand-img" src="{% static 'images/rado.png' %}" alt="">
+            </div>
+            <div class="brand-div">
+                <img class="brand-img" src="{% static 'images/swatch.png' %}" alt="">
+            </div>
+            <div class="brand-div">
+                <img class="brand-img" src="{% static 'images/omega-1.png' %}" alt="">
+            </div>
+            <div class="brand-div">
+                <img class="brand-img" src="{% static 'images/zenith copy.png' %}" alt="">
+            </div>
+        </div> 
+    </div>
+
+</div>
+
+{% endblock content%}

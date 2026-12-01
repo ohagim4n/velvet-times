@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Cart
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="cart-main-div">
+    <div class="cart-inside-div">
+        <div class="cart-products-div">
+            {% if cart %}
+              {% for i in cart %}
+              <div class="cart-product">
+                  <div class="cart-product-image-div"><img class="cart-product-img" src="{{ i.cart_product.watch_img.url }}" alt="{{ i.cart_product.watch_name }}"></div>
+                  <div class="cart-product-name-div"><p>{{ i.cart_product.watch_name }}</p></div>
+                  <div class="cart-product-price-div">₹ {{ i.price }}</div>
+
+
+                  <div class="quantity-controls">
+                     <form action="{% url 'decrement' i.id %}" method="post">
+                          {% csrf_token %}
+                          <button type="submit" class="one">-</button>  
+                     </form>
+                      <p class="two">{{ i.quantity }}</p>
+                     
+                      <form action="{% url 'increment' i.id %}" method="post">
+                          {% csrf_token %}
+                          <button type="submit" class="one">+</button>
+                      </form>
+                  </div>
+
+                  
+                  <div class="cart-product-buy-button">
+                      <form action="{% url 'order' i.id %}" method="post">
+                          {% csrf_token %}
+                          <button type="submit" class="buy">Buy Now</button>
+                      </form>
+                  </div>
+                  <div class="cart-product-delete-div"><a class="del-btn" href="{% url 'del_cart' i.id %}">Delete</a></div>
+              </div>
+              {% endfor %}
+            {% else %}
+              <div class="empty-cart-box">
+                  <p>Your cart is empty.</p>
+                  <a href="{% url 'latest' %}" class="browse-btn">Browse Collections</a>
+              </div>
+            {% endif %}
+        </div>
+        <div class="total-div">
+            <div class="cart-total-div">
+                <div class="cart-total-inside-div">
+                    <h1 class="cart-total-text">CART</h1>
+                </div>
+
+                <p class="cart-grand-total">
+                    Total : ₹ {{ total }}
+                </p>
+            </div>
+            <a class="my-orders-link" href="{% url 'order_page' %}">My Orders</a>
+        </div>
+    </div>
+</div>
+
+
+{% endblock content%}

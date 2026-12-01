@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Profile
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="profile-main-div">
+
+    <div class="profile-inside-div">
+        <div class="profile-text-div">
+            <p class="profile">PROFILE</p>
+        </div>
+        <div class="log-button-div">
+            <a href="{% url 'logout' %}" class="log-btn btn">LOGOUT</a>
+        </div>
+    </div>
+
+    <div class="profile-inside-div2">
+        <div class="profile-image-main-div">
+            <div class="profile-image-text-div">
+                <p class="profile-text">{{ request.user.username }}</p>
+            </div>
+            <div class="profile-img-div">
+                <img class="profile-image" src="{% static 'images/profile.jpg' %}" alt="Profile picture">
+            </div>
+        </div>
+         
+        <div class="profile-details-main-div">
+            <div class="profile-details-text-div">
+                <p class="details-text">Bio &amp; other details</p>
+                <a href="{% url 'profileform' %}" class="edit-bio bio">Edit Bio</a>
+            </div>
+            <div class="profile-details-inside-div">
+                <span class="detail-label">Email</span>
+                <p class="profle-email">{{ data.e_mail|default:"Not provided" }}</p>
+            </div>
+            <div class="profile-details-inside-div">
+                <span class="detail-label">Location</span>
+                <p class="profle-email">{{ data.location|default:"Not provided" }}</p>
+            </div>
+            <div class="profile-details-inside-div">
+                <span class="detail-label">Birth Date</span>
+                <p class="profle-email">{{ data.birth_date|default:"Not provided" }}</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock content%}

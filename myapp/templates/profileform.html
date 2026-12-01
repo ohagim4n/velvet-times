@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+{% extends 'base.html' %}
+
+{% block title %}
+VELVET TIMES | Edit Profile
+{% endblock title %}
+
+
+
+{% block content %}
+
+
+<div class="profile-page">
+
+    <div class="profile-form">
+        <p class="h1">Personal Information</p>
+        <form class="profile-1" method="post" action="">
+            {% csrf_token %}
+            
+            <input type="email" name="email" placeholder="E-mail address" required>
+            
+            <input type="text" name="location" placeholder="Location Details" required>
+       
+            <input type="date" name="date" required>
+            <button type="submit" class="profile-submit-btn">Submit</button>
+        </form>
+    </div>
+
+</div>
+
+
+{% endblock content %}

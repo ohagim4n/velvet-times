@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+{% load static %}
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}VELVET TIMES{% endblock title %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style2.css' %}">
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+    <link rel="stylesheet" href="{% static 'css/search.css' %}">
+    <link rel="stylesheet" href="{% static 'css/signup.css' %}">
+    <link rel="stylesheet" href="{% static 'css/cart.css' %}">
+    <link rel="stylesheet" href="{% static 'css/profile.css' %}">
+    <link rel="stylesheet" href="{% static 'css/order.css' %}">
+</head>
+
+<body>
+
+
+    <div class="mainnavbar">
+
+        <div class="navbar2">
+            <div class="watch-main">
+                <a href="{% url 'home' %}" class="brand-link"><p>VELVET TIMES</p></a>
+            </div>
+            <div class="watch-main2">
+                <a href="{% url 'home' %}#div-2">COLLECTIONS</a>
+                <a href="{% url 'home' %}#div-1">ABOUT</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            <div class="watch-main4">
+                <div class="home-div">
+                <a class="home" href="{% url 'home' %}">HOME</a>
+                </div>
+            </div>
+            <div class="watch-main3">
+                <a href="{% url 'search' %}" title="Search"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" color="white"
+                            class="bi bi-search" viewBox="0 0 16 16">
+                            <path
+                            d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                        </svg>
+                </a>
+                <a href="{% url 'cart' %}" title="Cart"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16" color="white">
+                            <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                            </svg>
+                        </a>
+                <a href="{% url 'login' %}" title="Login"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-person-fill-lock" viewBox="0 0 16 16" color="white">
+                            <path d="M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-9 8c0 1 1 1 1 1h5v-1a2 2 0 0 1 .01-.2 4.49 4.49 0 0 1 1.534-3.693Q8.844 9.002 8 9c-5 0-6 3-6 4m7 0a1 1 0 0 1 1-1v-1a2 2 0 1 1 4 0v1a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1zm3-3a1 1 0 0 0-1 1v1h2v-1a1 1 0 0 0-1-1"/>
+                            </svg></a>
+                <a href="{% url 'profile' %}" title="Profile"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" class="bi bi-person-square" viewBox="0 0 16 16" color="white">
+                            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                            <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1v-1c0-1-1-4-6-4s-6 3-6 4v1a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"/>
+                            </svg></a>
+            </div>
+            <button type="button" class="grid" id="mobile-menu-toggle" aria-label="Toggle Menu"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" color="white" fill="currentColor" class="bi bi-grid-fill" viewBox="0 0 16 16">
+                                <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5z"/>
+                                </svg></button>
+
+        </div>
+
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="{% url 'home' %}">HOME</a>
+            <a href="{% url 'home' %}#div-2">COLLECTIONS</a>
+            <a href="{% url 'home' %}#div-1">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+            <a href="{% url 'search' %}">SEARCH</a>
+            <a href="{% url 'cart' %}">CART</a>
+            <a href="{% url 'profile' %}">PROFILE</a>
+            <a href="{% url 'login' %}">LOGIN</a>
+        </div>
+
+    </div>
+
+
+
+
+    <main class="page-content">
+    {% block content %}
+
+    {% endblock content %}
+    </main>
+
+    <div class="bottom-main-div" id="contact">
+        <div class="bottom-inside-div">
+            <div class="bottom-inside-div2">
+                <div class="main-watch">
+                    <p class="watch">WATCH</p>
+                </div>
+            </div>
+
+            <div class="bottom-inside-div2">
+                <div class="menu-div">
+                    <p class="menu">MENU</p>
+                    <div class="info-div">
+                        <a class="info" href="">SHIPPING INFO</a>
+                    </div>
+                    <div class="info-div">
+                        <a class="info" href="">REFUNDS</a>
+                    </div>
+                    <div class="info-div">
+                        <a class="info" href="">HOW TO ORDER</a>
+                    </div>
+                    <div class="info-div">
+                        <a class="info" href="">HOW TO TRACK</a>
+                    </div>
+                    <div class="info-div">
+                        <a class="info" href="">SIZE GUIDES</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-inside-div3">
+                <div class="contact-us-main-div">
+                    <div class="contact-us-div">
+                        <a class="contact-us" href="">CONTACT US</a>
+                    </div>
+                    <div class="contact-us-div">
+                        <a class="contact-us" href="{% url 'profile' %}">MY ACCOUNT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-inside-div2">
+                <div class="news-div">
+                    <p class="news">SIGNUP FOR OUR LATEST NEWS</p>
+                </div>
+                <div class="signup-main-div">
+                    <a class="signup-div signup" href="{% url 'user_reg' %}">SIGN UP</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const menuToggle = document.getElementById('mobile-menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+        if (menuToggle && mobileNav) {
+            menuToggle.addEventListener('click', () => {
+                mobileNav.classList.toggle('open');
+            });
+        }
+    </script>
+
+</body>
+
+</html>

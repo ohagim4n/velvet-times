@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Login
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="login-main-div">
+    <div class="login-inside-div">
+        <h2 class="auth-heading">LOGIN</h2>
+
+        <form class="login-form" action="" method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button class="log" type="submit">LOGIN</button>
+        </form>
+
+        <div class="sign-main-div">
+            <a class="sign-div sign" href="{% url 'user_reg' %}">SIGN UP</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock content%}

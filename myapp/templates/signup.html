@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Sign Up
+{% endblock title %}
+
+{% block content %}
+<div class="signup-page-main-div">
+    <div class="signup-card">
+        <h2 class="signup-heading">SIGN UP FOR MORE COLLECTIONS</h2>
+
+        {% if messages %}
+            <div class="signup-messages">
+                {% for message in messages %}
+                    <p class="signup-error">{{ message }}</p>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <form method="POST" action="{% url 'user_reg' %}" class="signup-form">
+            {% csrf_token %}
+            <input class="signup-input" type="text" name="username" placeholder="Username" required>
+            <input class="signup-input" type="email" name="email" placeholder="Email" required>
+            <input class="signup-input" type="password" name="password" placeholder="Password" required>
+            <input class="signup-input" type="password" name="confirm_password" placeholder="Confirm Password" required>
+            <button type="submit" class="signup-submit-btn">SIGN UP</button>
+        </form>
+
+        <p class="signup-login-link">Already have an account? <a href="{% url 'login' %}">Login</a></p>
+    </div>
+</div>
+{% endblock content %}

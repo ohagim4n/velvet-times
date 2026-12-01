@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Collections
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="latest-main-div">
+    <div class="latest-main-inside-div">
+        <div class="latest-main-inside-div2">
+            <div class="text-latest-main-div">
+                <p class="text-latest">LATEST</p>
+            </div>
+        </div>
+            <div class="latest-main-inside-div3">
+                <div class="latest-main-inside">
+                    <div class="latest-page-image-main-div">
+                        {% for i in latest %}
+                        <div class="latest-page-image-div">
+                            <img class="latest-page-image" src="{{ i.watch_img.url }}" alt="{{ i.watch_name }}">
+                            <div class="latest-page-text-main-div">
+                                <div class="latest-page-text-div">
+                                    <div class="latest-page-text-div2">
+                                        <p class="latest-page-text">{{ i.watch_name }}</p>
+                                    </div>
+                                    <div class="latest-page-text-div2">
+                                        <p class="latest-page-text price-text">₹ {{ i.watch_price }}</p>
+                                    </div>
+                                </div>
+                                <div class="latest-page-text-div3">
+                                    <form method="post" action="{% url 'add_cart' i.id %}">
+                                        {% csrf_token %}
+                                        <button type="submit" class="buy-button">BUY</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+
+                </div>
+            </div>
+    </div>
+
+    <div class="latest-main-inside-div" id="popular">
+        <div class="popular-main-inside-div2">
+            <div class="text-popular-main-div">
+                <p class="text-latest">POPULAR</p>
+            </div>
+        </div>
+            <div class="latest-main-inside-div3">
+                <div class="latest-main-inside">
+                    <div class="latest-page-image-main-div">
+                        {% for i in popular %}
+                        <div class="latest-page-image-div">
+                            <img class="latest-page-image" src="{{ i.watch_img.url }}" alt="{{ i.watch_name }}">
+                            <div class="latest-page-text-main-div">
+                                <div class="latest-page-text-div">
+                                    <div class="latest-page-text-div2">
+                                        <p class="latest-page-text">{{ i.watch_name }}</p>
+                                    </div>
+                                    <div class="latest-page-text-div2">
+                                        <p class="latest-page-text price-text">₹ {{ i.watch_price }}</p>
+                                    </div>
+                                </div>
+                                <div class="latest-page-text-div3">
+                                    <form method="post" action="{% url 'add_cart' i.id %}">
+                                        {% csrf_token %}
+                                        <button type="submit" class="buy-button">BUY</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+
+                    </div>
+                </div>
+            </div>
+    </div>
+
+</div>
+
+{% endblock content%}
+

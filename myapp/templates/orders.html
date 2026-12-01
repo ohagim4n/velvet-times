@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block title %}
+VELVET TIMES | My Orders
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="order-div">
+   <h1>ORDERED PRODUCTS</h1>
+   <div class="order-products">
+   {% if order %}
+     {% for i in order %}
+     <div class="order-watch-div">
+      <img src="{{ i.product.watch_img.url }}" alt="{{ i.product.watch_name }}">
+      <p id="watch-n">{{ i.product.watch_name }}</p>
+      <p id="watch-p">Price : ₹ {{ i.product.watch_price }}</p>
+      <div class="orderd-div">
+        <p>Ordered</p>
+      </div>
+     </div>
+     {% endfor %}
+   {% else %}
+     <p class="no-orders-text">No orders placed yet.</p>
+   {% endif %}
+  </div>
+
+
+  {% if messages %}
+    {% for message in messages %}
+      <script>
+          alert("{{ message }}");
+      </script>
+    {% endfor %}
+  {% endif %}
+</div>
+{% endblock content%}

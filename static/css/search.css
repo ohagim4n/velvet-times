@@ -1,0 +1,132 @@
+.search-main-div {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: calc(100vh - 280px);
+    padding: 120px 24px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-inside-div-demo {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.search-inside-text {
+    color: rgb(199, 199, 199);
+    font-family: sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.search-inside-div {
+    width: 100%;
+}
+
+.search-div-inside {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 36px;
+}
+
+.search-form {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.search {
+    height: 50px;
+    flex: 1;
+    width: 100%;
+    padding: 0 20px;
+    border: 1px solid white;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    box-shadow: 0px 0px 12px rgba(255, 255, 255, 0.35);
+}
+
+.search-btn {
+    height: 50px;
+    padding: 0 22px;
+    border: 1px solid #B98F7D;
+    border-radius: 30px;
+    background-color: #B98F7D;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background-color: #9d8175;
+}
+
+.result-containor {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.data {
+    width: 210px;
+    border: 1px solid rgb(70, 70, 70);
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: #0b0b0b;
+    text-align: center;
+}
+
+.search-img {
+    height: 170px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid rgb(90, 90, 90);
+}
+
+.result {
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0;
+}
+
+.result-price {
+    color: #B98F7D;
+    font-weight: bold;
+    margin: 0;
+}
+
+.search-buy-btn {
+    padding: 8px 22px;
+    border: none;
+    border-radius: 5px;
+    background-color: #189d18;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-buy-btn:hover {
+    background-color: #1fb81f;
+}

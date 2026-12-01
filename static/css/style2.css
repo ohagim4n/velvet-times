@@ -1,0 +1,131 @@
+.latest-main-div {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 114px 24px 40px;
+}
+
+.latest-main-inside-div {
+    width: 100%;
+    margin-bottom: 48px;
+}
+
+.latest-main-inside-div2 {
+    width: 100%;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.popular-main-inside-div2 {
+    width: 100%;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.text-latest-main-div,
+.text-popular-main-div {
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgb(70, 70, 70);
+}
+
+.text-latest {
+    color: white;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.latest-main-inside-div3,
+.latest-main-inside {
+    width: 100%;
+}
+
+.latest-page-image-main-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.latest-page-image-div {
+    width: 265px;
+    border: 1px solid rgb(70, 70, 70);
+    border-radius: 6px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #0b0b0b;
+}
+
+.latest-page-image {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.latest-page-text-main-div {
+    width: 100%;
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.latest-page-text-div {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.latest-page-text-div2 {
+    width: 100%;
+}
+
+.latest-page-text {
+    color: white;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price-text {
+    color: #B98F7D;
+}
+
+.latest-page-text-div3 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.buy-button {
+    height: 42px;
+    width: 84px;
+    border: none;
+    border-radius: 5px;
+    background-color: #189d18;
+    color: white;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-button:hover {
+    background-color: #1fb81f;
+}

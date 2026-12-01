@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+VELVET TIMES | Search
+{% endblock title %}
+
+
+{% block content %}
+
+<div class="search-main-div">
+
+    <div class="search-inside-div-demo">
+        <p class="search-inside-text">SEARCH HERE</p>
+    </div>
+
+    <div class="search-inside-div">
+        <div class="search-div-inside">
+            <form class="search-form" action="" method="post">
+              {% csrf_token %}
+              <input class="search" name="search" type="search" placeholder="Search watches...">
+              <button type="submit" class="search-btn">Search</button>
+            </form>
+        </div>
+        <div class="result-containor">
+        {% for i in product %}
+        <div class="data">
+           <img class="search-img" src="{{ i.watch_img.url }}" alt="{{ i.watch_name }}">
+           <p class="result">{{ i.watch_name }}</p>
+           <p class="result-price">₹ {{ i.watch_price }}</p>
+           <form method="post" action="{% url 'add_cart' i.id %}">
+               {% csrf_token %}
+               <button type="submit" class="search-buy-btn">BUY</button>
+           </form>
+        </div>
+        {% endfor %}
+        </div>
+    </div>
+</div>
+
+{% endblock content%}

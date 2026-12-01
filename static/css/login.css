@@ -1,0 +1,121 @@
+.login-main-div {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: calc(100vh - 280px);
+    padding: 130px 24px 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-inside-div {
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid white;
+    border-radius: 12px;
+    padding: 32px 28px;
+    box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.35);
+    background-color: #080808;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.auth-heading {
+    margin: 0 0 20px 0;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-form p {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.login-form label {
+    color: #d6d6d6;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login-inside-div input {
+    height: 40px;
+    width: 100%;
+    padding: 0 12px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background-color: #141414;
+    color: white;
+    font-size: 15px;
+}
+
+.login-inside-div .errorlist {
+    list-style: none;
+    padding: 8px 12px;
+    margin: 0 0 8px 0;
+    background-color: rgba(220, 53, 69, 0.15);
+    border: 1px solid #dc3545;
+    border-radius: 6px;
+    color: #ff8b94;
+    font-size: 13px;
+}
+
+.log {
+    height: 44px;
+    width: 100%;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: none;
+    background-color: #189d18;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.log:hover {
+    background-color: #1fb81f;
+}
+
+.sign-main-div {
+    width: 100%;
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+.sign-div {
+    height: 44px;
+    width: 100%;
+    border: 1px solid white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.sign-div:hover {
+    background-color: white;
+    color: black;
+}
+
+.sign {
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
